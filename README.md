@@ -112,10 +112,10 @@ Confirm the source CSVs are in `dataset/`. Open `scripts/01_bronze_ddl_and_load.
 | --- | --- | --- |
 | 1 | `scripts/01_bronze_ddl_and_load.sql` | The `dw_bronze` tables are created and loaded from the CRM and ERP CSVs. Verify that expected source tables contain rows. |
 | 2 | Bronze queries in `scripts/02_data_cleaning_checks.sql` | Review source anomalies before running the transformations. |
-| 3 | `scripts/03_silver_transformations.sql` | The `dw_silver` tables and `LoadSilverLayer()` procedure are created. If the script only defines the procedure, execute the call below. |
+| 3 | `scripts/04_silver_transformations.sql` | The `dw_silver` tables and `LoadSilverLayer()` procedure are created. If the script only defines the procedure, execute the call below. |
 | 4 | Applicable Silver queries in `scripts/02_data_cleaning_checks.sql` | Review key uniqueness, required fields, financial anomalies, and date ranges. Check results against the rules for each field. |
-| 5 | `scripts/04_gold_views.sql` | The customer dimension, product dimension, and sales fact views are available in `dw_gold`. |
-| 6 | `scripts/05_analytics_queries.sql` | Sales trends, cumulative metrics, and customer and product profiles are returned. |
+| 5 | `scripts/05_gold_views.sql` | The customer dimension, product dimension, and sales fact views are available in `dw_gold`. |
+| 6 | `scripts/07_Advanced_analytics.sql` | Sales trends, cumulative metrics, and customer and product profiles are returned. |
 
 Run this after creating the procedure if the Silver script does not already call it:
 
